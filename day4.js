@@ -1,5 +1,5 @@
 const fs = require('node:fs');
-const file = fs.readFileSync(require('path').join(__dirname, 'inputs', `${require('path').basename(__filename, '.js')}.txt`), 'utf8').split('\n').map(e => e.split(''));
+const file = fs.readFileSync(require('path').join(__dirname, 'inputs', `${require('path').basename(__filename, '.js')}.txt`), 'utf8').split(/\r?\n/).map(e => e.split(''));
 
 const solve = (row, i) => {
     const start = row.slice(0, i);
